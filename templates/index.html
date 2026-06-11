@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songo Online</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Songo Online</h1>
+
+    <div class="menu">
+
+        <input type="text" id="playerName" placeholder="Votre nom">
+
+        <button onclick="createGame()">
+            Créer une partie
+        </button>
+
+        <hr>
+
+        <input type="text" id="gameCode" placeholder="Code de la partie">
+
+        <button onclick="joinGame()">
+            Rejoindre une partie
+        </button>
+
+    </div>
+
+    <div id="gameInfo">
+
+        <h2 id="codeDisplay"></h2>
+
+        <h3 id="turnDisplay"></h3>
+
+        <div class="scores">
+
+            <div>
+                Nord :
+                <span id="scoreNorth">0</span>
+            </div>
+
+            <div>
+                Sud :
+                <span id="scoreSouth">0</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="board">
+
+        <div id="northRow" class="row"></div>
+        <div id="southRow" class="row"></div>
+
+    </div>
+
+    <div id="message"></div>
+
+</div>
+
+<script src="/static/js/ajax.js"></script>
+<script src="/static/js/ui.js"></script>
+<script src="/static/js/game.js"></script>
+
+</body>
+</html>
